@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-cream: #f0ece4;
+  --color-dark: #080808;
+  --color-dark-nav: rgba(10, 10, 10, 0.92);
+  --color-gradient-start: #f38334;
+  --color-gradient-end: #da2e7d;
+  --color-text-primary: #1a1a1a;
+  --color-text-muted: rgba(255, 255, 255, 0.7);
+  --color-text-white: #ffffff;
+  --color-border-subtle: rgba(255, 255, 255, 0.07);
+  --font-sans: var(--font-inter);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-inter), -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--color-cream);
+  color: var(--color-text-primary);
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+
+/* Gradient text utility */
+.gradient-text {
+  background: linear-gradient(90deg, var(--color-gradient-start), var(--color-gradient-end));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
